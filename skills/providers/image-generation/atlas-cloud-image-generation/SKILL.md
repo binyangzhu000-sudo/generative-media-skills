@@ -143,6 +143,6 @@ Reject or repair an output against the brief. Do not describe a technically comp
 Official sources used for this skill, verified 2026-08-19:
 
 - [Atlas Cloud live model catalog](https://api.atlascloud.ai/api/v1/models)
-- [Atlas Cloud console and API-key management](https://www.atlascloud.ai/console/api-keys)
-- [Atlas Cloud model catalog](https://www.atlascloud.ai/models)
+- [Atlas Cloud console and API-key management](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_medium=link&utm_campaign=generative-media-skills)
+- [Atlas Cloud model catalog](https://www.atlascloud.ai/models?utm_source=github&utm_medium=link&utm_campaign=generative-media-skills)
 - Model-specific schema URLs returned by the live catalog; the helper loads the selected entry's current `schema` URL before validation.
